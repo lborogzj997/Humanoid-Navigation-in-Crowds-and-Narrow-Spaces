@@ -1,9 +1,9 @@
-# Humanoid Navigation in Crowds&Narrow Spaces
+# Adaptive Bipedal Robot Navigation 
 Navigation framework for bipedal humanoid robots in crowded and narrow environments, featuring adaptive body orientation and sideways passing. Includes MuJoCo demos and Unitree G1 deployment.
 
 
 
-# Humanoid Navigation in Crowds and Narrow Spaces
+# Adaptive Bipedal Robot Navigation
 
 > Social-aware navigation for bipedal humanoid robots in complex environments.
 
